@@ -1,5 +1,5 @@
 
-<svg width="800" height="738" viewBox="0 0 800 738" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="874" viewBox="0 0 800 874" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -46,7 +46,7 @@
           </style>
         
       
-      <rect class="" x="0" y="0" width="800" height="90" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
+      <rect class="" x="0" y="0" width="800" height="90" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
           <clipPath id="typewriter-clip-widget_1796143113738_0-1">
@@ -301,7 +301,7 @@
           </style>
         
       
-      <rect class="" x="0" y="0" width="280" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="280" height="280" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
           <clipPath id="typewriter-clip-widget_1796143113738_1-1">
@@ -510,7 +510,7 @@
           </style>
         
       
-      <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="504" height="280" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
           <clipPath id="typewriter-clip-widget_1796143113738_2-1">
@@ -536,7 +536,7 @@
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">.....................</tspan><tspan fill="#c9d1d9"> github.com/CardinalGit280</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 3</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 45</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 46</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
           </g>
         
   
@@ -547,7 +547,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="536" height="160" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="536" height="160" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
@@ -566,7 +566,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="240" height="160" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="240" height="160" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TECHNOLOGIES &amp; SKILLS ]</text>
@@ -580,7 +580,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="800" height="160" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="800" height="160" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ BIOGRAPHY ]</text>
@@ -591,6 +591,29 @@
       
       
     </g>
+  
+  
+    </g>
+  
+
+    <g transform="translate(0, 738)" id="widget-widget_699f39c3-ce98-4280-ae12-02d6dee3ad35">
+
+      
+      
+      <rect class="" x="0" y="0" width="800" height="120" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
+      
+      
+    <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ SOCIAL MEDIA ]</text>
+    
+        <a href="https://www.youtube.com/@cardinalboy-fy3lu" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDUuNzUiIGhlaWdodD0iMjgiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iWU9VVFVCRSI+PHRpdGxlPllPVVRVQkU8L3RpdGxlPjxnIHNoYXBlLXJlbmRlcmluZz0iY3Jpc3BFZGdlcyI+PHJlY3Qgd2lkdGg9IjEwNS43NSIgaGVpZ2h0PSIyOCIgZmlsbD0iI2ZmMDAwMCIvPjwvZz48ZyBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVmVyZGFuYSxHZW5ldmEsRGVqYVZ1IFNhbnMsc2Fucy1zZXJpZiIgdGV4dC1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgZm9udC1zaXplPSIxMDAiPjxpbWFnZSB4PSI5IiB5PSI3IiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGhyZWY9ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5Qm1hV3hzUFNKM2FHbDBaU0lnY205c1pUMGlhVzFuSWlCMmFXVjNRbTk0UFNJd0lEQWdNalFnTWpRaUlIaHRiRzV6UFNKb2RIUndPaTh2ZDNkM0xuY3pMbTl5Wnk4eU1EQXdMM04yWnlJK1BIUnBkR3hsUGxsdmRWUjFZbVU4TDNScGRHeGxQanh3WVhSb0lHUTlJazB5TXk0ME9UZ2dOaTR4T0RaaE15NHdNVFlnTXk0d01UWWdNQ0F3SURBdE1pNHhNakl0TWk0eE16WkRNVGt1TlRBMUlETXVOVFExSURFeUlETXVOVFExSURFeUlETXVOVFExY3kwM0xqVXdOU0F3TFRrdU16YzNMalV3TlVFekxqQXhOeUF6TGpBeE55QXdJREFnTUNBdU5UQXlJRFl1TVRnMlF6QWdPQzR3TnlBd0lERXlJREFnTVRKek1DQXpMamt6TGpVd01pQTFMamd4TkdFekxqQXhOaUF6TGpBeE5pQXdJREFnTUNBeUxqRXlNaUF5TGpFek5tTXhMamczTVM0MU1EVWdPUzR6TnpZdU5UQTFJRGt1TXpjMkxqVXdOWE0zTGpVd05TQXdJRGt1TXpjM0xTNDFNRFZoTXk0d01UVWdNeTR3TVRVZ01DQXdJREFnTWk0eE1qSXRNaTR4TXpaRE1qUWdNVFV1T1RNZ01qUWdNVElnTWpRZ01USnpNQzB6TGprekxTNDFNREl0TlM0NE1UUjZUVGt1TlRRMUlERTFMalUyT0ZZNExqUXpNa3d4TlM0NE1UZ2dNVEpzTFRZdU1qY3pJRE11TlRZNGVpSXZQand2YzNablBnPT0iLz48dGV4dCB0cmFuc2Zvcm09InNjYWxlKC4xKSIgeD0iNjI4Ljc1IiB5PSIxNzUiIHRleHRMZW5ndGg9IjYxNy41IiBmb250LXdlaWdodD0iYm9sZCI+WU9VVFVCRTwvdGV4dD48L2c+PC9zdmc+" x="24" y="44" width="107" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
+
+        <a href="mailto:zachrjohnson08@gmail.com" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NS4yNSIgaGVpZ2h0PSIyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFTUFJTCI+PHRpdGxlPkVNQUlMPC90aXRsZT48ZyBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiPjxyZWN0IHdpZHRoPSI4NS4yNSIgaGVpZ2h0PSIyOCIgZmlsbD0iI2VhNDMzNSIvPjwvZz48ZyBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVmVyZGFuYSxHZW5ldmEsRGVqYVZ1IFNhbnMsc2Fucy1zZXJpZiIgdGV4dC1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgZm9udC1zaXplPSIxMDAiPjxpbWFnZSB4PSI5IiB5PSI3IiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGhyZWY9ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5Qm1hV3hzUFNKM2FHbDBaU0lnY205c1pUMGlhVzFuSWlCMmFXVjNRbTk0UFNJd0lEQWdNalFnTWpRaUlIaHRiRzV6UFNKb2RIUndPaTh2ZDNkM0xuY3pMbTl5Wnk4eU1EQXdMM04yWnlJK1BIUnBkR3hsUGtkdFlXbHNQQzkwYVhSc1pUNDhjR0YwYUNCa1BTSk5NalFnTlM0ME5UZDJNVE11T1RBNVl6QWdMamt3TkMwdU56TXlJREV1TmpNMkxURXVOak0ySURFdU5qTTJhQzB6TGpneE9WWXhNUzQzTTB3eE1pQXhOaTQyTkd3dE5pNDFORFV0TkM0NU1YWTVMakkzTTBneExqWXpOa0V4TGpZek5pQXhMall6TmlBd0lEQWdNU0F3SURFNUxqTTJObFkxTGpRMU4yTXdMVEl1TURJeklESXVNekE1TFRNdU1UYzRJRE11T1RJM0xURXVPVFkwVERVdU5EVTFJRFF1TmpRZ01USWdPUzQxTkRoc05pNDFORFV0TkM0NU1TQXhMalV5T0MweExqRTBOVU15TVM0Mk9TQXlMakk0SURJMElETXVORE0wSURJMElEVXVORFUzZWlJdlBqd3ZjM1puUGc9PSIvPjx0ZXh0IHRyYW5zZm9ybT0ic2NhbGUoLjEpIiB4PSI1MjYuMjUiIHk9IjE3NSIgdGV4dExlbmd0aD0iNDEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj5FTUFJTDwvdGV4dD48L2c+PC9zdmc+" x="141" y="44" width="92" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
   
   
     </g>
