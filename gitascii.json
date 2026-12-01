@@ -13,7 +13,7 @@
       },
       "config": {
         "showTitle": true,
-        "backgroundColor": "#060606",
+        "backgroundColor": "transparent",
         "accentColor": "#58a6ff",
         "borderColor": "#252525",
         "animationType": "typewriter",
@@ -11526,10 +11526,10 @@
         ],
         "borderColor": "#252525",
         "accentColor": "#ffffff",
-        "backgroundColor": "#060606",
+        "backgroundColor": "transparent",
         "animationType": "typewriter",
         "animationPreviewKey": 1,
-        "hideBorder": false,
+        "hideBorder": true,
         "dithering": true
       },
       "locked": false,
@@ -11549,12 +11549,12 @@
         "height": 280
       },
       "config": {
-        "backgroundColor": "#060606",
+        "backgroundColor": "transparent",
         "borderColor": "#252525",
         "accentColor": "transparent",
         "animationType": "typewriter",
         "animationPreviewKey": 1,
-        "hideBorder": false,
+        "hideBorder": true,
         "showFollowing": false,
         "customLocation": "Gainesville",
         "customCompany": "",
@@ -11578,8 +11578,8 @@
         "height": 160
       },
       "config": {
-        "backgroundColor": "#060606",
-        "hideBorder": false
+        "backgroundColor": "transparent",
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -11610,8 +11610,8 @@
         ],
         "theme": "dark",
         "perLine": 5,
-        "backgroundColor": "#060606",
-        "hideBorder": false
+        "backgroundColor": "transparent",
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -11631,14 +11631,45 @@
         "height": 160
       },
       "config": {
-        "backgroundColor": "#060606",
-        "hideBorder": false,
+        "backgroundColor": "transparent",
+        "hideBorder": true,
         "customBio": "I'm a self-taught, passionate programmer and web developer. I have extensive experience in HTML and CSS. I strongly believe in and contribute to Open Source.",
-        "borderColor": "#252525"
+        "borderColor": "#252525",
+        "textAlign": "left",
+        "showTitle": true
       },
       "locked": false,
       "visible": true,
       "zIndex": 6
+    },
+    {
+      "instanceId": "widget_699f39c3-ce98-4280-ae12-02d6dee3ad35",
+      "widgetId": "social-media",
+      "name": "Social-media Widget",
+      "position": {
+        "x": 0,
+        "y": 738
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "selectedSocials": [
+          "youtube",
+          "email"
+        ],
+        "socialUrls": {
+          "github": "https://github.com/CardinalGit280",
+          "youtube": "https://www.youtube.com/@cardinalboy-fy3lu",
+          "email": "mailto:zachrjohnson08@gmail.com"
+        },
+        "backgroundColor": "transparent",
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
     }
   ],
   "globalStyles": {
