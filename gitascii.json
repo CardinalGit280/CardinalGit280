@@ -11526,12 +11526,13 @@
           ]
         ],
         "borderColor": "#252525",
-        "accentColor": "#f0f0f0",
+        "accentColor": "#00ffff",
         "backgroundColor": "transparent",
         "animationType": "typewriter",
         "animationPreviewKey": 1,
         "hideBorder": true,
-        "dithering": true
+        "dithering": true,
+        "customTitle": ""
       },
       "locked": false,
       "visible": true,
@@ -11542,8 +11543,8 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 288,
-        "y": 114
+        "x": 296,
+        "y": 106
       },
       "size": {
         "width": 504,
@@ -11560,7 +11561,7 @@
         "customLocation": "Gainesville",
         "customCompany": "",
         "valueColor": "#c9d1d9",
-        "showJoined": true
+        "showJoined": false
       },
       "locked": false,
       "visible": true,
@@ -11571,8 +11572,8 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 0,
-        "y": 554
+        "x": 10,
+        "y": 562
       },
       "size": {
         "width": 536,
@@ -11591,8 +11592,8 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 536,
-        "y": 554
+        "x": 552,
+        "y": 562
       },
       "size": {
         "width": 240,
@@ -11610,7 +11611,7 @@
           "tailwind"
         ],
         "theme": "dark",
-        "perLine": 5,
+        "perLine": 4,
         "backgroundColor": "transparent",
         "hideBorder": true
       },
@@ -11625,7 +11626,7 @@
       "name": "Bio Widget",
       "position": {
         "x": 0,
-        "y": 386
+        "y": 394
       },
       "size": {
         "width": 800,
@@ -11642,6 +11643,26 @@
       "locked": false,
       "visible": true,
       "zIndex": 6
+    },
+    {
+      "instanceId": "widget_973ef2a6-eadb-4bef-8a5d-40567dfd8495",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 734
+      },
+      "size": {
+        "width": 800,
+        "height": 250
+      },
+      "config": {
+        "backgroundColor": "transparent",
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
     }
   ],
   "globalStyles": {
@@ -11659,7 +11680,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796152243234_3fefp",
-    "updatedAt": "2026-12-01T19:10:45.230Z"
+    "revision": "rev_1796500108980_dt784",
+    "updatedAt": "2026-12-05T19:48:31.876Z"
   }
 }
